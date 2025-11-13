@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biografía de Gustavo Cerati</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Gustavo Cerati</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#biografia">Biografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#discografia">Discografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tributo">Tributo</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid bg-light text-center py-5">
+        <h1 class="display-4">Gustavo Cerati</h1>
+        <p class="lead">Músico, cantautor, compositor y leyenda del rock en español.</p>
+        <a href="#biografia" class="btn btn-primary btn-lg">Leer Biografía</a>
+    </div>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4" id="biografia">Biografía</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <!-- 
+                      AQUÍ PONES LA IMAGEN DE SODA STEREO
+                      Busca una imagen en Google, haz clic derecho, "Copiar dirección de imagen",
+                      y pégala en el 'src' de abajo, reemplazando la URL de placehold.co.
+                    -->
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.Gi4J1N7ci9gId3sonNM7LwHaE8?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Soda Stereo">
+                    <div class="card-body">
+                        <h5 class="card-title">Inicios y Soda Stereo</h5>
+                        <p class="card-text">Nacido en Buenos Aires, Cerati formó Soda Stereo en 1982. La banda se convirtió en un fenómeno cultural, definiendo el sonido del rock latinoamericano en los 80 y 90.</p>
+                        <a href="#" class="btn btn-primary">Leer Más</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <!-- 
+                      AQUÍ PONES LA IMAGEN DE CERATI SOLISTA
+                      Reemplaza la URL de placehold.co con la URL de tu imagen.
+                    -->
+                    <img src="https://purodiseno.lat/wp-content/uploads/2023/08/CERATI.-2.png" class="card-img-top" alt="Carrera Solista">
+                    <div class="card-body">
+                        <h5 class="card-title">Carrera Solista</h5>
+                        <p class="card-text">Paralelo a Soda y tras su disolución, Cerati construyó una aclamada carrera solista con álbumes como 'Bocanada' y 'Ahí Vamos', mostrando su profunda evolución artística.</p>
+                        <a href="#" class="btn btn-primary">Leer Más</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <!-- 
+                      AQUÍ PONES LA IMAGEN DEL LEGADO
+                      Reemplaza la URL de placehold.co con la URL de tu imagen.
+                    -->
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.vON8nAMLXcFzOi-H9sIpRgHaEK?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Legado">
+                    <div class="card-body">
+                        <h5 class="card-title">Legado y 'Fuerza Natural'</h5>
+                        <p class="card-text">Su último álbum, 'Fuerza Natural' (2009), fue una obra maestra. Tras su ACV en 2010, falleció en 2014, pero su música e influencia perduran inspirando a generaciones.</p>
+                        <a href="#" class="btn btn-primary">Leer Más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5" id="tributo">
+        <h2 class="text-center mb-4">Deja tus datos si eres un verdadero fan como yo :)</h2>
+        <form>
+            <div class="mb-3">
+                <label for="name" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="name" placeholder="Tu Nombre">
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Tu Email">
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="message" rows="3" placeholder="Tu Mensaje"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+
+    <footer class="bg-light text-center py-4">
+        <p>© 2024 Tributo a Gustavo Cerati</p>
+    </footer>
+</body>
+</html>
